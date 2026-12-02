@@ -1,0 +1,62 @@
+<mujoco model="candy_cup">
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor_collision" type="cylinder" pos="0 0 0.002" size="0.0275 0.002" group="0" contype="1" conaffinity="1" mass="0.055" friction="0.3 0.003 0.0001" rgba="0 0 0 0" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="floor_visual" type="cylinder" pos="0 0 0.002" size="0.0275 0.002" group="1" contype="0" conaffinity="0" mass="0" rgba="0.13 0.43 0.46 1" />
+        <geom name="wall_00_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.02500000 0.00000000 0.037" size="0.0025 0.0055 0.033" quat="1.00000000 0 0 0.00000000" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_00_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.02500000 0.00000000 0.037" size="0.0025 0.0055 0.033" quat="1.00000000 0 0 0.00000000" />
+        <geom name="lip_00_visual" type="box" pos="0.02500000 0.00000000 0.069" size="0.0027 0.0056 0.001" quat="1.00000000 0 0 0.00000000" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_01_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.02309699 0.00956709 0.037" size="0.0025 0.0055 0.033" quat="0.98078528 0 0 0.19509032" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_01_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.02309699 0.00956709 0.037" size="0.0025 0.0055 0.033" quat="0.98078528 0 0 0.19509032" />
+        <geom name="lip_01_visual" type="box" pos="0.02309699 0.00956709 0.069" size="0.0027 0.0056 0.001" quat="0.98078528 0 0 0.19509032" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_02_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.01767767 0.01767767 0.037" size="0.0025 0.0055 0.033" quat="0.92387953 0 0 0.38268343" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_02_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.01767767 0.01767767 0.037" size="0.0025 0.0055 0.033" quat="0.92387953 0 0 0.38268343" />
+        <geom name="lip_02_visual" type="box" pos="0.01767767 0.01767767 0.069" size="0.0027 0.0056 0.001" quat="0.92387953 0 0 0.38268343" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_03_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.00956709 0.02309699 0.037" size="0.0025 0.0055 0.033" quat="0.83146961 0 0 0.55557023" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_03_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.00956709 0.02309699 0.037" size="0.0025 0.0055 0.033" quat="0.83146961 0 0 0.55557023" />
+        <geom name="lip_03_visual" type="box" pos="0.00956709 0.02309699 0.069" size="0.0027 0.0056 0.001" quat="0.83146961 0 0 0.55557023" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_04_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.00000000 0.02500000 0.037" size="0.0025 0.0055 0.033" quat="0.70710678 0 0 0.70710678" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_04_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.00000000 0.02500000 0.037" size="0.0025 0.0055 0.033" quat="0.70710678 0 0 0.70710678" />
+        <geom name="lip_04_visual" type="box" pos="0.00000000 0.02500000 0.069" size="0.0027 0.0056 0.001" quat="0.70710678 0 0 0.70710678" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_05_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.00956709 0.02309699 0.037" size="0.0025 0.0055 0.033" quat="0.55557023 0 0 0.83146961" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_05_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.00956709 0.02309699 0.037" size="0.0025 0.0055 0.033" quat="0.55557023 0 0 0.83146961" />
+        <geom name="lip_05_visual" type="box" pos="-0.00956709 0.02309699 0.069" size="0.0027 0.0056 0.001" quat="0.55557023 0 0 0.83146961" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_06_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.01767767 0.01767767 0.037" size="0.0025 0.0055 0.033" quat="0.38268343 0 0 0.92387953" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_06_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.01767767 0.01767767 0.037" size="0.0025 0.0055 0.033" quat="0.38268343 0 0 0.92387953" />
+        <geom name="lip_06_visual" type="box" pos="-0.01767767 0.01767767 0.069" size="0.0027 0.0056 0.001" quat="0.38268343 0 0 0.92387953" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_07_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.02309699 0.00956709 0.037" size="0.0025 0.0055 0.033" quat="0.19509032 0 0 0.98078528" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_07_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.02309699 0.00956709 0.037" size="0.0025 0.0055 0.033" quat="0.19509032 0 0 0.98078528" />
+        <geom name="lip_07_visual" type="box" pos="-0.02309699 0.00956709 0.069" size="0.0027 0.0056 0.001" quat="0.19509032 0 0 0.98078528" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_08_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.02500000 0.00000000 0.037" size="0.0025 0.0055 0.033" quat="0.00000000 0 0 1.00000000" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_08_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.02500000 0.00000000 0.037" size="0.0025 0.0055 0.033" quat="0.00000000 0 0 1.00000000" />
+        <geom name="lip_08_visual" type="box" pos="-0.02500000 0.00000000 0.069" size="0.0027 0.0056 0.001" quat="0.00000000 0 0 1.00000000" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_09_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.02309699 -0.00956709 0.037" size="0.0025 0.0055 0.033" quat="-0.19509032 0 0 0.98078528" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_09_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.02309699 -0.00956709 0.037" size="0.0025 0.0055 0.033" quat="-0.19509032 0 0 0.98078528" />
+        <geom name="lip_09_visual" type="box" pos="-0.02309699 -0.00956709 0.069" size="0.0027 0.0056 0.001" quat="-0.19509032 0 0 0.98078528" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_10_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.01767767 -0.01767767 0.037" size="0.0025 0.0055 0.033" quat="-0.38268343 0 0 0.92387953" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_10_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.01767767 -0.01767767 0.037" size="0.0025 0.0055 0.033" quat="-0.38268343 0 0 0.92387953" />
+        <geom name="lip_10_visual" type="box" pos="-0.01767767 -0.01767767 0.069" size="0.0027 0.0056 0.001" quat="-0.38268343 0 0 0.92387953" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_11_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.00956709 -0.02309699 0.037" size="0.0025 0.0055 0.033" quat="-0.55557023 0 0 0.83146961" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_11_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.00956709 -0.02309699 0.037" size="0.0025 0.0055 0.033" quat="-0.55557023 0 0 0.83146961" />
+        <geom name="lip_11_visual" type="box" pos="-0.00956709 -0.02309699 0.069" size="0.0027 0.0056 0.001" quat="-0.55557023 0 0 0.83146961" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_12_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="-0.00000000 -0.02500000 0.037" size="0.0025 0.0055 0.033" quat="-0.70710678 0 0 0.70710678" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_12_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="-0.00000000 -0.02500000 0.037" size="0.0025 0.0055 0.033" quat="-0.70710678 0 0 0.70710678" />
+        <geom name="lip_12_visual" type="box" pos="-0.00000000 -0.02500000 0.069" size="0.0027 0.0056 0.001" quat="-0.70710678 0 0 0.70710678" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_13_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.00956709 -0.02309699 0.037" size="0.0025 0.0055 0.033" quat="-0.83146961 0 0 0.55557023" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_13_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.00956709 -0.02309699 0.037" size="0.0025 0.0055 0.033" quat="-0.83146961 0 0 0.55557023" />
+        <geom name="lip_13_visual" type="box" pos="0.00956709 -0.02309699 0.069" size="0.0027 0.0056 0.001" quat="-0.83146961 0 0 0.55557023" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_14_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.01767767 -0.01767767 0.037" size="0.0025 0.0055 0.033" quat="-0.92387953 0 0 0.38268343" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_14_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.01767767 -0.01767767 0.037" size="0.0025 0.0055 0.033" quat="-0.92387953 0 0 0.38268343" />
+        <geom name="lip_14_visual" type="box" pos="0.01767767 -0.01767767 0.069" size="0.0027 0.0056 0.001" quat="-0.92387953 0 0 0.38268343" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <geom name="wall_15_collision" group="0" contype="1" conaffinity="1" mass="0.004" friction="0.3 0.003 0.0001" rgba="0 0 0 0" type="box" pos="0.02309699 -0.00956709 0.037" size="0.0025 0.0055 0.033" quat="-0.98078528 0 0 0.19509032" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_15_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.14 0.55 0.58 1" type="box" pos="0.02309699 -0.00956709 0.037" size="0.0025 0.0055 0.033" quat="-0.98078528 0 0 0.19509032" />
+        <geom name="lip_15_visual" type="box" pos="0.02309699 -0.00956709 0.069" size="0.0027 0.0056 0.001" quat="-0.98078528 0 0 0.19509032" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.95 0.91 1" />
+        <site name="mouth_center" pos="0 0 0.070" size="0.001" rgba="0 0 0 0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.070" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0275 0 0.035" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

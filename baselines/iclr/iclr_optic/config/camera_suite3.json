@@ -1,0 +1,29 @@
+{
+  "name": "panel_closeup",
+  "position": [
+    -0.1025,
+    0.5,
+    1.3
+  ],
+  "rotation": [
+    [
+      -0.9982048454657787,
+      0.03294991392580804,
+      -0.05001389467860641
+    ],
+    [
+      -0.05989229072794672,
+      -0.5491652320968006,
+      0.8335649113101068
+    ],
+    [
+      3.469446951953614e-18,
+      0.8350639802005287,
+      0.5501528414646706
+    ]
+  ],
+  "fovy_deg": 60.0,
+  "image_size": 256,
+  "body": "world",
+  "provenance": "the fixed panel_closeup ('image') camera of the Suite 3 scene; the label convention checked on episodes 0, 300 and 900 (within 3 px)"
+}

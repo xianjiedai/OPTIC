@@ -1,0 +1,68 @@
+# BPP's behavior prompting policy (libero_policy_dunetp: prompt encoder + diffusion U-Net, ~46 GB at batch 100)
+# trained on one OPTIC suite with the benchmark's training pairs. Everything model- and optimizer-related is copied from
+# libero_policy_dunetp.yaml / libero_policy_base.yaml at BPP 96294c3; only data, pairing, epochs and the in-loop
+# LIBERO rollouts (replaced by OPTIC's evaluation after training) differ.
+defaults:
+  - policy_base
+  - model: prompt_diffusion_unet
+  - task: optic_suite1
+  - _self_
+
+exp_name: optic_${task.condition}
+
+model:
+  obs_encoder:
+    use_attention_sink: true
+    obs_encoder:
+      use_pool_modality_pos_embed: false
+
+dataloader:
+  batch_size: 100
+  num_workers: 8
+  persistent_workers: false
+  pin_memory: true
+  shuffle: true
+
+val_dataloader:
+  batch_size: 16
+  num_workers: 4
+  persistent_workers: false
+  pin_memory: true
+  shuffle: false
+
+optimizer:
+  lr: 5.0e-5
+  weight_decay: 1.0e-6
+  betas: [0.95, 0.999]
+
+checkpoint:
+  save_last_ckpt: true          # checkpoints/latest.ckpt after every pass (EMA weights)
+  save_last_snapshot: false
+  save_train_loss_ckpt_every: 10  # also keeps passes 0, 10 and the last one
+  topk:
+    monitor_key: train_loss
+    format_str: epoch={epoch:04d}-train_loss={train_loss:.3f}.ckpt
+    k: 5
+    mode: min
+
+training:
+  num_epochs: 20                # 20 passes; pass p prompts each target with supports[p % K]
+  rollout_every: -1             # no in-loop simulator; OPTIC's evaluation runs on the final checkpoint
+  sample_every: 5
+  val_every: -1                 # no validation split: every Train episode is a target
+  gradient_accumulate_every: 1
+  lr_scheduler: cosine
+  lr_warmup_proportion: 0.05
+  use_ema: true
+  freeze_encoder: false
+  mixed_precision: bf16
+  clip_grad_norm: 0.3
+  seed: 0
+  group_dataloader_by_task:     # routed to bpp_optic.dataset.ExplicitPairBatchedDataset by bpp_optic.train
+    enabled: true
+    balanced: true
+    log_frequency: false
+
+logging:
+  project: bpp_optic
+  mode: offline

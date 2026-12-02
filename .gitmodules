@@ -1,0 +1,9 @@
+[submodule "third_party/icrt"]
+	path = third_party/icrt
+	url = https://github.com/xianjiedai/icrt-optic.git
+[submodule "third_party/LIBERO"]
+	path = third_party/LIBERO
+	url = https://github.com/Lifelong-Robot-Learning/LIBERO.git
+[submodule "third_party/behavior_prompting"]
+	path = third_party/behavior_prompting
+	url = https://github.com/xianjiedai/behavior-prompting-optic.git

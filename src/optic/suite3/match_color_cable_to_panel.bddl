@@ -1,0 +1,41 @@
+(define (problem Libero_Color_Cable_Matching)
+  (:domain robosuite)
+  (:language Insert the cable plug into a socket on the panel)
+  (:regions
+    (panel_start
+      (:target main_table)
+      (:ranges ((0.0799 -0.0001 0.0801 0.0001)))
+      (:yaw_rotation ((0.0 0.0)))
+    )
+    (cradle_start
+      (:target main_table)
+      (:ranges ((-0.2826 -0.0001 -0.2824 0.0001)))
+      (:yaw_rotation ((0.0 0.0)))
+    )
+    (cable_start
+      (:target main_table)
+      (:ranges ((-0.265 -0.020 -0.235 0.020)))
+      (:yaw_rotation ((-0.10 0.10)))
+    )
+  )
+  (:fixtures
+    main_table - table
+    color_panel_1 - color_panel
+    pickup_cradle_1 - pickup_cradle
+  )
+  (:objects
+    color_cable_1 - color_cable
+  )
+  (:obj_of_interest
+    color_cable_1
+    color_panel_1
+  )
+  (:init
+    (On color_panel_1 main_table_panel_start)
+    (On pickup_cradle_1 main_table_cradle_start)
+    (On color_cable_1 main_table_cable_start)
+  )
+  (:goal
+    (And (ColorPlugged color_cable_1 color_panel_1))
+  )
+)

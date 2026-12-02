@@ -1,0 +1,23 @@
+{
+  "assets": [
+    {
+      "name": "Seigaiha",
+      "original_file": "originals/seigaiha.svg",
+      "author": "Life of Riley",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Seigaiha.svg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Seigaiha.svg",
+      "license": "Public domain (PD-self)",
+      "sha256": "c4bc5b1741bc96f604601bb82cf7e4ee4cfbc33608aa71517df79e6bb4ce9a81"
+    },
+    {
+      "name": "Oak Veneer 01",
+      "file": "oak_veneer_01_diff_1k.png",
+      "author": "Jenelle van Heerden",
+      "source_page": "https://polyhaven.com/a/oak_veneer_01",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/oak_veneer_01/oak_veneer_01_diff_1k.png",
+      "license": "CC0",
+      "license_url": "https://polyhaven.com/license",
+      "sha256": "0f815b3d49d21c4edeea00c8708455ecd904fc747b0c1d3402e52c26fa70cbc9"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+OPTIC: Object-or-Position Tests for In-Context imitation learning
+Copyright 2026 The OPTIC authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). The data (Hugging Face dataset daixianjie/OPTIC) are
+released under CC BY 4.0.
+
+This repository includes third-party material under its own license:
+
+1. src/optic/suite2/scene/assets/textures
+   "Seigaiha" by Life of Riley (public domain, Wikimedia Commons) and "Oak Veneer 01" by Jenelle van Heerden
+   (CC0, Poly Haven); see LICENSE.md and provenance.json in that directory.
+
+2. baselines/bpp
+   The training configuration (bpp_optic/config) is copied from BPP (MIT License),
+   https://github.com/real-stanford/behavior_prompting, at commit 96294c3; see baselines/bpp/LICENSE.txt.
+
+3. baselines/iclr
+   iclr_optic/model.py and iclr_optic/visual_trace.py port the visual trace of ICLR (Apache License 2.0),
+   https://github.com/toannguyen1904/ICLR, at commit 1f0f7c7; see baselines/iclr/LICENSE.txt.
+
+Third-party code referenced as git submodules (fetched by `git clone --recurse-submodules`, each under its own
+license):
+
+1. third_party/LIBERO
+   LIBERO (MIT License), https://github.com/Lifelong-Robot-Learning/LIBERO, at commit f78abd68.
+
+2. third_party/icrt
+   ICRT (Apache License 2.0), https://github.com/Max-Fu/icrt, through the fork
+   https://github.com/xianjiedai/icrt-optic at commit 37e225f4; each file the fork adds or changes says so at the top.
+
+3. third_party/behavior_prompting
+   BPP (MIT License), https://github.com/real-stanford/behavior_prompting, through the fork
+   https://github.com/xianjiedai/behavior-prompting-optic at commit 3c2f9b63 (upstream 96294c3 plus one commit).
+
+Not included (installed at setup, under its own license): robosuite (MIT License).

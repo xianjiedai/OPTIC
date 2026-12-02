@@ -1,0 +1,99 @@
+{
+  "recipe": "icrt_optic",
+  "summary": "One ICRT recipe for OPTIC Suites 1, 2 and 3 at native 10 Hz; only the data, the benchmark's training supports and the evaluation cases differ by suite",
+  "initialization": "random transformer (seed 0), frozen CrossMAE ViT-B vision; no DROID or other policy checkpoint",
+  "action_representation": "native 7-D OSC action plus EOS, unchanged and unnormalized; proprio unchanged",
+  "supervision": "all 16 future actions of each target step (all_future); the policy executes the first prediction",
+  "support_rule": "pass p pairs each Train target with supports[p % K] from the suite's OPTIC training supports",
+  "models": {
+    "match": "match pairs, mode 0",
+    "object": "object pairs, mode 0",
+    "location": "location pairs, mode 1",
+    "unified": "object and location pairs of the same target together, mode of each pair",
+    "two_demo": "two supports per pair from the suite's training_pairs_two_demo.json (pairs[p] in pass p), mode 0; Suites 1 and 2"
+  },
+  "checkpoint_used": "pass_20.pt only; pass_10.pt is kept to check whether 20 passes were enough, never scored",
+  "trainer_arguments": [
+    "--passes",
+    "20",
+    "--target-batch",
+    "8",
+    "--microbatch",
+    "8",
+    "--context",
+    "512",
+    "--stride",
+    "1",
+    "--fps",
+    "10",
+    "--seed",
+    "0",
+    "--lr",
+    "0.0005",
+    "--lr-floor",
+    "0.00005",
+    "--weight-decay",
+    "0.01",
+    "--clip-grad-norm",
+    "1.0",
+    "--action-objective",
+    "all_future",
+    "--action-codec",
+    "delta",
+    "--save-every",
+    "500",
+    "--save-passes",
+    "10",
+    "20"
+  ],
+  "suites": {
+    "1": {
+      "collection": "suite1",
+      "dataset": "suite1_native10_train",
+      "train_episodes": 2015,
+      "roles": {
+        "file": "meta/scenes.jsonl",
+        "field": "split",
+        "train": "train"
+      },
+      "supports": "benchmarks/suite1/training_pairs.json",
+      "supports_sha256": "dd3c8bb2e5e87949c173ca060c0e4da37948e480d4b054d9a1d2046b7798e203",
+      "two_demo": {
+        "supports": "benchmarks/suite1/training_pairs_two_demo.json",
+        "supports_sha256": "165a90dc6800c6f66862ab5487bc265ae8d8037b4ce887d6bc89519af94eb247"
+      },
+      "lerobot": "."
+    },
+    "2": {
+      "collection": "suite2",
+      "lerobot": ".",
+      "dataset": "suite2_native10_train",
+      "train_episodes": 1920,
+      "roles": {
+        "file": "meta/scenes.jsonl",
+        "field": "split",
+        "train": "train"
+      },
+      "supports": "benchmarks/suite2/training_pairs.json",
+      "supports_sha256": "da3fdc7cab840e39b534bd9d6e53a416a6b72894de059666decceb5d9507d987",
+      "two_demo": {
+        "supports": "benchmarks/suite2/training_pairs_two_demo.json",
+        "supports_sha256": "bca88485cd47ddae6ad62931e301a47caba7060d8124b2b955fc8684aed46349",
+        "context": 1024
+      }
+    },
+    "3": {
+      "collection": "suite3",
+      "dataset": "upright_v10_train",
+      "train_episodes": 1080,
+      "roles": {
+        "file": "meta/scenes.jsonl",
+        "field": "split",
+        "train": "train"
+      },
+      "supports": "benchmarks/suite3/training_pairs.json",
+      "supports_sha256": "5dfeb07137e919df7ab725ab93a9a781a17c84e39ae27ac3cb4511146713dece",
+      "lerobot": "."
+    }
+  }
+}

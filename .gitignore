@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv
+/DATA
+/OUT
+/MODELS
+/runs
+.pytest_cache/
+/.libero-config

@@ -1,0 +1,22 @@
+<mujoco model="receiving_bin">
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="floor_collision" type="box" pos="0 0 0.006" size="0.091 0.091 0.006" group="0" contype="1" conaffinity="1" mass="0.20" rgba="0 0 0 0" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="floor_visual" type="box" pos="0 0 0.006" size="0.091 0.091 0.006" group="1" contype="0" conaffinity="0" mass="0" rgba="0.82 0.79 0.66 1" />
+        <geom name="wall_east_collision" group="0" contype="1" conaffinity="1" mass="0.015" rgba="0 0 0 0" type="box" pos="0.088 0 0.0295" size="0.003 0.091 0.0255" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_east_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.88 0.86 0.76 1" type="box" pos="0.088 0 0.0295" size="0.003 0.091 0.0255" />
+        <geom name="wall_west_collision" group="0" contype="1" conaffinity="1" mass="0.015" rgba="0 0 0 0" type="box" pos="-0.088 0 0.0295" size="0.003 0.091 0.0255" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_west_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.88 0.86 0.76 1" type="box" pos="-0.088 0 0.0295" size="0.003 0.091 0.0255" />
+        <geom name="wall_north_collision" group="0" contype="1" conaffinity="1" mass="0.015" rgba="0 0 0 0" type="box" pos="0 0.088 0.0295" size="0.085 0.003 0.0255" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_north_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.88 0.86 0.76 1" type="box" pos="0 0.088 0.0295" size="0.085 0.003 0.0255" />
+        <geom name="wall_south_collision" group="0" contype="1" conaffinity="1" mass="0.015" rgba="0 0 0 0" type="box" pos="0 -0.088 0.0295" size="0.085 0.003 0.0255" solref="0.004 1" solimp="0.99 0.999 0.001" />
+        <geom name="wall_south_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.88 0.86 0.76 1" type="box" pos="0 -0.088 0.0295" size="0.085 0.003 0.0255" />
+        <site name="contain_region" type="box" pos="0 0 0.0295" quat="1 0 0 0" size="0.085 0.085 0.0255" rgba="0 0 0 0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.055" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.091 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>
