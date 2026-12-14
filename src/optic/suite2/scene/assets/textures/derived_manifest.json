@@ -1,0 +1,88 @@
+{
+  "source": "originals/seigaiha.svg",
+  "source_sha256": "c4bc5b1741bc96f604601bb82cf7e4ee4cfbc33608aa71517df79e6bb4ce9a81",
+  "method": "Downloaded public-domain vector: use its internal200x200 repeat, vector recolor and stroke widths;6 repeats around circumference;16 panel viewBoxes rasterized256x256 and rotated90 degrees counterclockwise for native cube right-face UVs.",
+  "source_region": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "wrap_dimensions": [
+    1200,
+    450
+  ],
+  "panel_count": 16,
+  "same_motif_for_all_cups": true,
+  "palettes": {
+    "A": {
+      "background": "#ecd9be",
+      "ink": "#b95136"
+    },
+    "B": {
+      "background": "#dce5cf",
+      "ink": "#397460"
+    },
+    "C": {
+      "background": "#dce5ed",
+      "ink": "#416c94"
+    }
+  },
+  "generated_sha256": {
+    "plain_ivory.png": "af83085d57300b929d6538e1f7d00de94a8ca41b2cd960a70d5deea3c3452d4d",
+    "seigaiha_a_panel_00.png": "83a26cb833960a83c62ee5f258fc8b2dfd65e5b1370da0930eefdabac18fe1b5",
+    "seigaiha_a_panel_01.png": "2b3b42b5f7b1f723e4ca762e870d3647c29166a1179eea81d9a0d825c0db2a16",
+    "seigaiha_a_panel_02.png": "23dadbba50555d1f998c532606a24f226eeb99bd95fe2234e36f020f19e4cd94",
+    "seigaiha_a_panel_03.png": "c63244f29e940d1fcc3acbbfb6adcfa05b6a5c2444b17cd81217101748fff404",
+    "seigaiha_a_panel_04.png": "6157150b15d96933ee132e08f3d8c78bca08929cc5644fb48f863944d20ab309",
+    "seigaiha_a_panel_05.png": "f5eafda4e7edfdfab6ee74a7a8e8c0a0de7686dff9cfc2e82631960971b78600",
+    "seigaiha_a_panel_06.png": "09e52c8e90b82c7456c9a2e86d34305bf9f231ab50050f4671d8d25a10533c49",
+    "seigaiha_a_panel_07.png": "8506229ac76385801e9859e59d3136b3505d512d79075386e6c1247338333956",
+    "seigaiha_a_panel_08.png": "83a26cb833960a83c62ee5f258fc8b2dfd65e5b1370da0930eefdabac18fe1b5",
+    "seigaiha_a_panel_09.png": "2b3b42b5f7b1f723e4ca762e870d3647c29166a1179eea81d9a0d825c0db2a16",
+    "seigaiha_a_panel_10.png": "23dadbba50555d1f998c532606a24f226eeb99bd95fe2234e36f020f19e4cd94",
+    "seigaiha_a_panel_11.png": "c63244f29e940d1fcc3acbbfb6adcfa05b6a5c2444b17cd81217101748fff404",
+    "seigaiha_a_panel_12.png": "6157150b15d96933ee132e08f3d8c78bca08929cc5644fb48f863944d20ab309",
+    "seigaiha_a_panel_13.png": "f5eafda4e7edfdfab6ee74a7a8e8c0a0de7686dff9cfc2e82631960971b78600",
+    "seigaiha_a_panel_14.png": "09e52c8e90b82c7456c9a2e86d34305bf9f231ab50050f4671d8d25a10533c49",
+    "seigaiha_a_panel_15.png": "8506229ac76385801e9859e59d3136b3505d512d79075386e6c1247338333956",
+    "seigaiha_a_wrap.svg": "a785182f4cf5e8bcd9cae52ed9525ce494eb575a9c5c5b6adcada32a92e1358f",
+    "seigaiha_a_wrap.png": "ce71d9c370ceb52a1d8498530b5111c408ea393d9b598d20b25f779a96f25c4e",
+    "seigaiha_b_panel_00.png": "e8c52c2361cdfbb6e3054f11a7492e272ccf85d9a38769503fc085a2f41cc09f",
+    "seigaiha_b_panel_01.png": "974520cbbb7e70eb021c7e748087cb72c9a654124e6a45ad579a2c1248436598",
+    "seigaiha_b_panel_02.png": "c0dd048d365266207fa7ed89f8d81755c55a498edafe34737ee5eb0af5e7b917",
+    "seigaiha_b_panel_03.png": "7a11b1f283dfa85b789a7419694fe15ff6b793833651f4353b6607282ddebf7f",
+    "seigaiha_b_panel_04.png": "ade4f4cef7500762a11eb198f8fb5f00d99adcc28cf6306c7915073bb4458862",
+    "seigaiha_b_panel_05.png": "0e6c943e86ea2c101bef7b93b5776bb8ef86c41615505218c5f1233679097b67",
+    "seigaiha_b_panel_06.png": "5dc252a081894c0db955f727273b42ef311e8c1d07e3e6f5715a45335a71b1b9",
+    "seigaiha_b_panel_07.png": "3619b35ff5dfccdaa3cd9b2f1b436695f486109ea088c86e87923ae6aa23ca34",
+    "seigaiha_b_panel_08.png": "e8c52c2361cdfbb6e3054f11a7492e272ccf85d9a38769503fc085a2f41cc09f",
+    "seigaiha_b_panel_09.png": "974520cbbb7e70eb021c7e748087cb72c9a654124e6a45ad579a2c1248436598",
+    "seigaiha_b_panel_10.png": "c0dd048d365266207fa7ed89f8d81755c55a498edafe34737ee5eb0af5e7b917",
+    "seigaiha_b_panel_11.png": "7a11b1f283dfa85b789a7419694fe15ff6b793833651f4353b6607282ddebf7f",
+    "seigaiha_b_panel_12.png": "ade4f4cef7500762a11eb198f8fb5f00d99adcc28cf6306c7915073bb4458862",
+    "seigaiha_b_panel_13.png": "0e6c943e86ea2c101bef7b93b5776bb8ef86c41615505218c5f1233679097b67",
+    "seigaiha_b_panel_14.png": "5dc252a081894c0db955f727273b42ef311e8c1d07e3e6f5715a45335a71b1b9",
+    "seigaiha_b_panel_15.png": "3619b35ff5dfccdaa3cd9b2f1b436695f486109ea088c86e87923ae6aa23ca34",
+    "seigaiha_b_wrap.svg": "7267b4ad83e647f03883efc363db5591a9146f94b8aa363f18e0657cff69d5c5",
+    "seigaiha_b_wrap.png": "23c95c1c93735184df4cd75167579d7704d1eff17bce82356aa8bfe2bfe2b033",
+    "seigaiha_c_panel_00.png": "37a4476865b63ff7a997e0029d77f36c447d10a7ff73d96fb8091a26ae154519",
+    "seigaiha_c_panel_01.png": "b9a34168ffba271282d4d3d9664d7f84c345cc507b513e7fc231473d8cbdb068",
+    "seigaiha_c_panel_02.png": "0e13a17e40119765d1fc72cb0409f73b023c426031d2b274c2ca727eeb1618aa",
+    "seigaiha_c_panel_03.png": "2a4483ed2034885d0dbf92a6210bd559b940442c95434b6f35a96b29645f91fc",
+    "seigaiha_c_panel_04.png": "0a46df11203bdf5cc729bec2eccbc27a0acd813496a53c5c3bc3ceb6ce55492a",
+    "seigaiha_c_panel_05.png": "99db439d405a03548f3a3640d7fb4a754b89bf70ee90049d614ff9407af1f255",
+    "seigaiha_c_panel_06.png": "206634b6d08c5380503f23fc1520e61e9164c11f36ec5bc90f0c6b2e977b4662",
+    "seigaiha_c_panel_07.png": "c156dfdb658bff39fa35c5145406b3d333c012a961b6ce5bb9e8d47374c847bd",
+    "seigaiha_c_panel_08.png": "37a4476865b63ff7a997e0029d77f36c447d10a7ff73d96fb8091a26ae154519",
+    "seigaiha_c_panel_09.png": "b9a34168ffba271282d4d3d9664d7f84c345cc507b513e7fc231473d8cbdb068",
+    "seigaiha_c_panel_10.png": "0e13a17e40119765d1fc72cb0409f73b023c426031d2b274c2ca727eeb1618aa",
+    "seigaiha_c_panel_11.png": "2a4483ed2034885d0dbf92a6210bd559b940442c95434b6f35a96b29645f91fc",
+    "seigaiha_c_panel_12.png": "0a46df11203bdf5cc729bec2eccbc27a0acd813496a53c5c3bc3ceb6ce55492a",
+    "seigaiha_c_panel_13.png": "99db439d405a03548f3a3640d7fb4a754b89bf70ee90049d614ff9407af1f255",
+    "seigaiha_c_panel_14.png": "206634b6d08c5380503f23fc1520e61e9164c11f36ec5bc90f0c6b2e977b4662",
+    "seigaiha_c_panel_15.png": "c156dfdb658bff39fa35c5145406b3d333c012a961b6ce5bb9e8d47374c847bd",
+    "seigaiha_c_wrap.svg": "807da5a63ce9dcde6e317c6553a798f3c78cdd80d1f89c9bfe00770c81f7060d",
+    "seigaiha_c_wrap.png": "a90944633458e842ea1e9031a3f6d67d0f88d05203ec08066ef5fb75a06275c2"
+  }
+}

@@ -1,0 +1,21 @@
+# The model environment of the Instant-Fold baseline (Python 3.10): training, conversion and the policy server.
+# Versions of the environment that trained the paper's models; PyTorch 2.11.0 for CUDA 12.8.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+cuda-bindings==12.9.7
+cuda-pathfinder==1.6.0
+transformers==5.7.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==1.33.0
+numpy==1.26.4
+scipy==1.15.3
+einops==0.8.2
+h5py==3.16.0
+pyyaml==6.0.3
+tqdm==4.70.1
+pillow==12.3.0
+opencv-python-headless==4.10.0.84
+pyarrow==19.0.1
+pytest==9.2.0

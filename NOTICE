@@ -1,0 +1,51 @@
+OPTIC: Object-or-Position Tests for In-Context imitation learning
+Copyright 2026 The OPTIC authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). The data (Hugging Face dataset daixianjie/OPTIC) are
+released under CC BY 4.0.
+
+This repository includes third-party material under its own license:
+
+1. src/optic/suite2/scene/assets/textures
+   "Seigaiha" by Life of Riley (public domain, Wikimedia Commons) and "Oak Veneer 01" by Jenelle van Heerden
+   (CC0, Poly Haven); see LICENSE.md and provenance.json in that directory.
+
+2. baselines/bpp
+   The training configuration (bpp_optic/config) is copied from BPP (MIT License),
+   https://github.com/real-stanford/behavior_prompting, at commit 96294c3; see baselines/bpp/LICENSE.txt.
+
+3. baselines/iclr
+   iclr_optic/model.py and iclr_optic/visual_trace.py port the visual trace of ICLR (Apache License 2.0),
+   https://github.com/toannguyen1904/ICLR, at commit 1f0f7c7; see baselines/iclr/LICENSE.txt.
+
+4. baselines/instant_fold
+   ifold_optic/model.py adapts the DenoiseActor of Instant-Fold (MIT License),
+   https://github.com/kelthuzadyl/Instant-Fold, at commit 9daad24; see baselines/instant_fold/LICENSE.txt.
+
+Third-party code referenced as git submodules (fetched by `git submodule update --init`, each under its own
+license):
+
+1. third_party/LIBERO
+   LIBERO (MIT License), https://github.com/Lifelong-Robot-Learning/LIBERO, at commit f78abd68.
+
+2. third_party/icrt
+   ICRT (Apache License 2.0), https://github.com/Max-Fu/icrt, through the fork
+   https://github.com/xianjiedai/icrt-optic at commit 37e225f4; each file the fork adds or changes says so at the top.
+
+3. third_party/behavior_prompting
+   BPP (MIT License), https://github.com/real-stanford/behavior_prompting, through the fork
+   https://github.com/xianjiedai/behavior-prompting-optic at commit 3c2f9b63 (upstream 96294c3 plus one commit).
+
+4. third_party/contextflow
+   ContextFlow (Apache License 2.0), https://github.com/dingjiansw101/ContextFlow, at commit c6dee891, unchanged; it
+   is a fork of openpi (Apache License 2.0), https://github.com/Physical-Intelligence/openpi.
+
+5. third_party/imop
+   IMOP, https://github.com/mlzxy/imop, at commit ca235242. Its repository has no license file; this repository
+   includes none of its code (baselines/imop is OPTIC's own code and imports it from the submodule).
+
+6. third_party/instant_fold
+   Instant-Fold (MIT License), https://github.com/kelthuzadyl/Instant-Fold, at commit 9daad24 (unchanged).
+
+Not included (installed or downloaded at setup, each under its own license): robosuite (MIT License); the pi0 base
+weights that the ContextFlow baseline starts from, downloaded from openpi.

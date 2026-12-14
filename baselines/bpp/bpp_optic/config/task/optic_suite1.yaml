@@ -1,0 +1,4 @@
+defaults:
+  - optic_defaults
+
+name: optic_suite1

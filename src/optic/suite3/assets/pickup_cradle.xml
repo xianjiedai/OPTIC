@@ -1,0 +1,13 @@
+<mujoco model="pickup_cradle">
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="tray_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.3" type="box" pos="0 0 0.015" size="0.0475 0.022 0.015" />
+        <geom name="tray_visual" group="1" contype="0" conaffinity="0" mass="0" rgba="0.33 0.36 0.39 1" type="box" pos="0 0 0.015" size="0.0475 0.022 0.015" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.03" size=".001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0475 0 0.015" size=".001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

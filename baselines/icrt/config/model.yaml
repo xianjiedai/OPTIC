@@ -1,0 +1,41 @@
+# Model-only configuration of the OPTIC ICRT models (read by icrt_optic/_training/model_builder.py).
+# Resolve both paths relative to the baseline root before constructing a model.
+model_cfg:
+  policy_cfg:
+    phase: pretrain
+    scratch_llama_config: config/model_config/custom_transformer.json
+    pred_action_only: true
+    remove_proprio: false
+    no_prompt_loss: true
+    decoder_pred_head: mlp
+    kl_div_loss: false
+    scale_loss: 1.0
+    step_weight: 1.0
+    mode_conditioning: learned
+    num_modes: 2
+    multikv_attn_pool: false
+    adapter_num_heads: 8
+    adapter_mlp_ratio: 4.0
+    camera_pos_emb: false
+    modality_pos_emb: false
+    separate_camera_adapter: true
+  vision_encoder_cfg:
+    vision_encoder: checkpoints/crossmae_rtx/cross-mae-rtx-vitb.pth
+    # Loads the local CrossMAE file; prevents a separate ImageNet download.
+    vision_nonpretrained: true
+    vision_unfreeze_all: false
+    vision_unfreeze_last_n: 0
+    vision_lora: false
+shared_cfg:
+  batch_size: 1
+  rot_6d: false
+  seq_length: 512
+  seed: 0
+  num_cameras: 2
+  num_pred_steps: 16
+  use_delta_action: false
+  proprio_dim_override: 8
+  # 7 control channels + the trailing EOS placeholder.
+  # pred_action_only removes EOS, so model.action_dim and output controls are 7.
+  action_dim_override: 8
+  scale_action: null

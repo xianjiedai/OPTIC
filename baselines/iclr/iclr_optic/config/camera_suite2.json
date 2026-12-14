@@ -1,0 +1,29 @@
+{
+  "name": "agentview",
+  "position": [
+    0.658613,
+    0.0,
+    1.61035
+  ],
+  "rotation": [
+    [
+      0.0,
+      -0.6282662749116676,
+      0.777998385479441
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.777998385479441,
+      0.6282662749116676
+    ]
+  ],
+  "fovy_deg": 52.0,
+  "image_size": 256,
+  "body": "world",
+  "provenance": "the fixed agentview ('image') camera that every Suite 2 scene model declares (quat 0.638018 0.30485 0.30485 0.638018, fovy 52); the label convention checked on episodes 0, 300 and 900 (within 3 px)"
+}

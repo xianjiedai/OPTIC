@@ -1,0 +1,34 @@
+(define (problem Libero_Pour_Candy_Tabletop)
+  (:domain robosuite)
+  (:language Grasp the cup and pour its nine candies into the receiving bin)
+  (:regions
+    (cup_start
+      (:target main_table)
+      (:ranges ((-0.121 -0.181 -0.119 -0.179)))
+      (:yaw_rotation ((0.0 0.0)))
+    )
+    (bin_start
+      (:target main_table)
+      (:ranges ((0.079 0.179 0.081 0.181)))
+      (:yaw_rotation ((0.0 0.0)))
+    )
+    (contain_region (:target receiving_bin_1))
+  )
+  (:fixtures
+    main_table - table
+    receiving_bin_1 - receiving_bin
+  )
+  (:objects
+    candy_cup_1 - candy_cup
+    candy_ball_1 candy_ball_2 candy_ball_3 candy_ball_4 candy_ball_5 candy_ball_6 candy_ball_7 candy_ball_8 candy_ball_9 - candy_ball
+  )
+  (:obj_of_interest
+    candy_cup_1 receiving_bin_1
+    candy_ball_1 candy_ball_2 candy_ball_3 candy_ball_4 candy_ball_5 candy_ball_6 candy_ball_7 candy_ball_8 candy_ball_9
+  )
+  (:init
+    (On receiving_bin_1 main_table_bin_start)
+    (On candy_cup_1 main_table_cup_start)
+  )
+  (:goal (And (In candy_ball_1 receiving_bin_1_contain_region)))
+)

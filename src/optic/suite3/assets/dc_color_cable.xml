@@ -1,0 +1,65 @@
+<mujoco model="dc_color_cable">
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="cylinder" pos="0 0 0.030" size="0.015 0.030" name="grip_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.048" />
+        <geom type="cylinder" pos="0 0 0.030" size="0.015 0.030" name="grip_visual" group="1" contype="0" conaffinity="0" rgba="0.15 0.17 0.19 1" mass="0" />
+        <geom type="cylinder" pos="0 0 -0.013" size="0.0075 0.013" name="barrel_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.006" />
+        <geom type="cylinder" pos="0 0 -0.013" size="0.0075 0.013" name="barrel_visual" group="1" contype="0" conaffinity="0" rgba="0.72 0.75 0.78 1" mass="0" />
+        <geom type="cylinder" pos="0 0 0.001" size="0.012 0.002" name="collar_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" />
+        <geom type="cylinder" pos="0 0 0.001" size="0.012 0.002" name="collar_visual" group="1" contype="0" conaffinity="0" rgba="0.63 0.66 0.69 1" mass="0" />
+        <geom type="capsule" fromto="0 0 0.058 0 0 0.070" size="0.007" name="strain_relief_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.004" />
+        <geom type="capsule" fromto="0 0 0.058 0 0 0.070" size="0.007" name="strain_relief_visual" group="1" contype="0" conaffinity="0" rgba="0.16 0.17 0.18 1" mass="0" />
+        <site name="insertion_tip" pos="0 0 -0.026" size="0.001" rgba="0 0 0 0" />
+        <body name="cable_segment_00" pos="0 0 0.068">
+          <joint name="cable_bend_00" type="ball" damping="0.0001" stiffness="0.0006" />
+          <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_00_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+          <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_00_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+          <body name="cable_segment_01" pos="0 0 0.023">
+            <joint name="cable_bend_01" type="ball" damping="0.0001" stiffness="0.0006" />
+            <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_01_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+            <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_01_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+            <body name="cable_segment_02" pos="0 0 0.023">
+              <joint name="cable_bend_02" type="ball" damping="0.0001" stiffness="0.0006" />
+              <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_02_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+              <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_02_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+              <body name="cable_segment_03" pos="0 0 0.023">
+                <joint name="cable_bend_03" type="ball" damping="0.0001" stiffness="0.0006" />
+                <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_03_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_03_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                <body name="cable_segment_04" pos="0 0 0.023">
+                  <joint name="cable_bend_04" type="ball" damping="0.0001" stiffness="0.0006" />
+                  <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_04_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                  <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_04_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                  <body name="cable_segment_05" pos="0 0 0.023">
+                    <joint name="cable_bend_05" type="ball" damping="0.0001" stiffness="0.0006" />
+                    <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_05_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                    <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_05_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                    <body name="cable_segment_06" pos="0 0 0.023">
+                      <joint name="cable_bend_06" type="ball" damping="0.0001" stiffness="0.0006" />
+                      <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_06_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                      <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_06_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                      <body name="cable_segment_07" pos="0 0 0.023">
+                        <joint name="cable_bend_07" type="ball" damping="0.0001" stiffness="0.0006" />
+                        <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_07_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                        <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_07_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                        <body name="cable_segment_08" pos="0 0 0.023">
+                          <joint name="cable_bend_08" type="ball" damping="0.0001" stiffness="0.0006" />
+                          <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_08_collision" group="0" contype="1" conaffinity="1" rgba="0 0 0 0" mass="0.001" />
+                          <geom type="capsule" fromto="0 0 0 0 0 0.023" size="0.0035" name="cable_08_visual" group="1" contype="0" conaffinity="0" rgba="0.09 0.10 0.11 1" mass="0" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 -0.026" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.08" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.035 0 0.02" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

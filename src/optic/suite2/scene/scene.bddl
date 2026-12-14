@@ -1,0 +1,37 @@
+(define (problem Libero_Pour_Three_Candy_Tabletop)
+  (:domain robosuite)
+  (:language Grasp a selected colored cup and pour its candies into a selected colored receiving container)
+  (:regions
+    (cup_A_start (:target main_table) (:ranges ((-0.321 -0.381 -0.319 -0.379))) (:yaw_rotation ((0.0 0.0))))
+    (cup_B_start (:target main_table) (:ranges ((-0.321 -0.081 -0.319 -0.079))) (:yaw_rotation ((0.0 0.0))))
+    (cup_C_start (:target main_table) (:ranges ((-0.321 0.219 -0.319 0.221))) (:yaw_rotation ((0.0 0.0))))
+    (bin_M_start (:target main_table) (:ranges ((-0.001 -0.281 0.001 -0.279))) (:yaw_rotation ((0.0 0.0))))
+    (bin_N_start (:target main_table) (:ranges ((-0.001 -0.061 0.001 -0.059))) (:yaw_rotation ((0.0 0.0))))
+    (bin_O_start (:target main_table) (:ranges ((-0.001 0.159 0.001 0.161))) (:yaw_rotation ((0.0 0.0))))
+    (contain_region (:target receiving_bin_M))
+    (contain_region (:target receiving_bin_N))
+    (contain_region (:target receiving_bin_O))
+  )
+  (:fixtures
+    main_table - table
+    receiving_bin_M receiving_bin_N receiving_bin_O - receiving_bin
+  )
+  (:objects
+    candy_cup_A candy_cup_B candy_cup_C - candy_cup
+    candy_ball_A_1 candy_ball_A_2 candy_ball_A_3 candy_ball_A_4 candy_ball_A_5 candy_ball_A_6 candy_ball_A_7 candy_ball_A_8 candy_ball_A_9
+    candy_ball_B_1 candy_ball_B_2 candy_ball_B_3 candy_ball_B_4 candy_ball_B_5 candy_ball_B_6 candy_ball_B_7 candy_ball_B_8 candy_ball_B_9
+    candy_ball_C_1 candy_ball_C_2 candy_ball_C_3 candy_ball_C_4 candy_ball_C_5 candy_ball_C_6 candy_ball_C_7 candy_ball_C_8 candy_ball_C_9 - candy_ball
+  )
+  (:obj_of_interest
+    candy_cup_A candy_cup_B candy_cup_C receiving_bin_M receiving_bin_N receiving_bin_O
+  )
+  (:init
+    (On receiving_bin_M main_table_bin_M_start)
+    (On receiving_bin_N main_table_bin_N_start)
+    (On receiving_bin_O main_table_bin_O_start)
+    (On candy_cup_A main_table_cup_A_start)
+    (On candy_cup_B main_table_cup_B_start)
+    (On candy_cup_C main_table_cup_C_start)
+  )
+  (:goal (And (In candy_ball_A_1 receiving_bin_M_contain_region)))
+)

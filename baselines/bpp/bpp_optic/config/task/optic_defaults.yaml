@@ -1,0 +1,105 @@
+# Shapes, prompt chunking and augmentation of BPP's libero_defaults.yaml at 96294c3, with OPTIC's 10 Hz:
+# BPP's LIBERO data is 20 Hz and keeps one prompt frame per 20 actions (1 Hz); OPTIC keeps one per 10 (also 1 Hz).
+# Language and goal-image inputs are dropped (BPP's prompting policy ignores them).
+low_dim_obs_horizon: 2
+img_obs_horizon: 2
+action_horizon: 16
+condition: match                # match, object, location, unified (object + location pairs, mode embedding) or two_demo
+data_root: ???                  # bpp_optic.convert output (replay.zarr, pairs.json)
+
+shape_meta: &shape_meta
+  image_resolution: 224
+  prompt_sequence_length: 768
+  max_prompt_full_demos: 1
+  prompt_chunk_n_actions: 10
+  pad_end_prompt_actions: zeros
+  max_sequence_length: 500      # longest support the prompt position embedding accepts (50 prompt steps, as BPP)
+  use_prompting: true
+  prompt_sample_mode: pair
+  action:
+    horizon: ${task.action_horizon}
+    down_sample_steps: 1
+    type: low_dim
+    shape: [10]
+    rep: delta
+    components:
+      - type: pos
+        size: 3
+      - type: rot
+        size: 6
+      - type: gripper_open_close
+        size: 1
+  obs:
+    agentview_rgb:              # OPTIC `image` (Suites 1 and 2 agentview, Suite 3 panel close-up)
+      horizon: ${task.img_obs_horizon}
+      down_sample_steps: 1
+      shape: [3, 224, 224]
+      type: rgb
+      ignore_by_policy: false
+      prompt_type: observation
+      include_in_prompt_current_obs: true
+    eye_in_hand_rgb:            # OPTIC `wrist_image`
+      horizon: ${task.img_obs_horizon}
+      down_sample_steps: 1
+      shape: [3, 224, 224]
+      type: rgb
+      ignore_by_policy: false
+      prompt_type: observation
+      include_in_prompt_current_obs: true
+    ee_pos:
+      shape: [3]
+      type: low_dim
+      horizon: ${task.low_dim_obs_horizon}
+      down_sample_steps: 1
+      ignore_by_policy: false
+      prompt_type: proprioception
+      include_in_prompt_current_obs: true
+    ee_ori:                     # OPTIC state axis-angle -> rot6d
+      shape: [6]
+      type: low_dim
+      horizon: ${task.low_dim_obs_horizon}
+      down_sample_steps: 1
+      ignore_by_policy: false
+      prompt_type: proprioception
+      include_in_prompt_current_obs: true
+    gripper_states:
+      shape: [2]
+      type: low_dim
+      horizon: ${task.low_dim_obs_horizon}
+      down_sample_steps: 1
+      ignore_by_policy: false
+      prompt_type: proprioception
+      include_in_prompt_current_obs: true
+
+eval_image_transforms:
+  _target_: behavior_prompting.train_network.common.augmentation.ImageAugmentation
+  shape_meta: ${shape_meta}
+  transforms:
+    - type: CenterCrop
+      ratio: 0.95
+
+train_image_transforms:
+  _target_: behavior_prompting.train_network.common.augmentation.ImageAugmentation
+  shape_meta: ${shape_meta}
+  transforms:
+    - type: RandomCrop
+      ratio: 0.95
+    - _target_: torchvision.transforms.ColorJitter
+      brightness: 0.3
+      contrast: 0.4
+      saturation: 0.5
+      hue: 0.08
+
+dataset:
+  _target_: bpp_optic.dataset.OpticPairDataset
+  shape_meta: ${shape_meta}
+  zarr_path: ${task.data_root}/replay.zarr
+  pairs_path: ${task.data_root}/pairs.json
+  condition: ${task.condition}
+  action_padding: true
+  val_ratio: 0.0
+  prompts_per_batch: 4          # 4 targets x 25 timesteps per batch of 100, each block with its own support
+  supports_per_prompt: 1        # 2 for two_demo: two supports per prompt, concatenated in time (build_two_demo_pairs)
+  zero_state: none              # input ablation: all zeroes ee_pos, ee_ori, gripper_states (support and observation)
+  zero_image: none              # input ablation: all blacks agentview_rgb, eye_in_hand_rgb (support and observation)
+  seed: 0
